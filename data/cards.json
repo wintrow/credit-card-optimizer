@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-07",
   "commonMerchants": [
     "一般消費",
     "LINE Pay",
@@ -464,7 +464,7 @@
         "rate": 0.015,
         "note": "一般海外交易服務費 1.5%；台新Pay+日韓指定交易另有減免活動。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:47.385Z"
+      "lastCrawledAt": "2026-12-07T08:19:57.349Z"
     },
     {
       "id": "esun-unicard-visa",
@@ -718,7 +718,7 @@
         "rate": 0.015,
         "note": "國外交易服務費 1.5%（銀行慣例；以帳單為準）。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:48.798Z",
+      "lastCrawledAt": "2026-12-07T08:19:59.188Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -834,7 +834,7 @@
         "rate": 0.015,
         "note": "國外交易服務費 1.5%（回饋另計）。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:50.097Z",
+      "lastCrawledAt": "2026-12-07T08:20:00.735Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -987,7 +987,7 @@
         "rate": 0.015,
         "note": "國外交易服務費 1.5%（如有）。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:51.032Z",
+      "lastCrawledAt": "2026-12-07T08:20:01.780Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -1125,7 +1125,7 @@
         "rate": 0.015,
         "note": "國外交易服務費 1.5%。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:51.316Z",
+      "lastCrawledAt": "2026-12-07T08:20:02.358Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -1184,7 +1184,7 @@
         "rate": 0,
         "note": "No foreign transaction fee（依官方產品頁常規）。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:52.079Z",
+      "lastCrawledAt": "2026-12-07T08:20:02.751Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -1240,7 +1240,7 @@
         "rate": 0.03,
         "note": "Foreign transaction fee 3%（公開資料）。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:52.216Z",
+      "lastCrawledAt": "2026-12-07T08:20:03.315Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     },
@@ -1286,7 +1286,7 @@
         "rate": 0,
         "note": "No foreign transaction fee。"
       },
-      "lastCrawledAt": "2026-11-30T08:29:52.530Z",
+      "lastCrawledAt": "2026-12-07T08:20:03.912Z",
       "planHintRules": [],
       "noRewardExceptionRules": []
     }
